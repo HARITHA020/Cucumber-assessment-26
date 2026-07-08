@@ -6,7 +6,7 @@
         "description": "",
         "id": "haritha_08-07-2026-login-functionality;login-validation-with-multiple-credentials",
         "keyword": "Scenario Outline",
-        "line": 15,
+        "line": 14,
         "name": "Login validation with multiple credentials",
         "steps": [
           {
@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 829928300
+              "duration": 1377217999
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 4211369099
+              "duration": 3724504200
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 487943199
+              "duration": 542823899
             }
           },
           {
@@ -53,7 +53,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 63474299
+              "duration": 88313900
             }
           },
           {
@@ -66,7 +66,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 31461600
+              "duration": 45078999
             }
           },
           {
@@ -79,34 +79,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1037128000
+              "duration": 952388000
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 10,
-            "name": "the login result should be \"success\"",
+            "name": "the message \"\" should be displayed",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:24"
             },
             "result": {
               "status": "passed",
-              "duration": 41423999
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 11,
-            "name": "the message \"\" should be displayed",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:32"
-            },
-            "result": {
-              "status": "failed",
-              "duration": 5018649799,
-              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (D:\\expleo company traning doc\\Haritha cucumber playwright Assesment-26\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:581:17)\n    at processTimers (node:internal/timers:519:7)"
+              "duration": 87423799
             }
           },
           {
@@ -114,7 +100,117 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 762452699
+              "duration": 877886400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "haritha_08-07-2026-login-functionality;login-validation-with-multiple-credentials",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "Login validation with multiple credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 986662699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user is on the Demo Web Shop login page",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4292423500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user clicks the Login link",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 497082299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the user enters the email \"haritha@gmail.com\"",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 88901499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "the user enters the password \"haritha\"",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41142599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the user clicks the Log in button",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 493419799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the message \"The credentials provided are incorrect\" should be displayed",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 73051800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 781459599
             }
           }
         ],
@@ -138,7 +234,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 842167400
+              "duration": 988251099
             }
           },
           {
@@ -151,7 +247,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 3844206599
+              "duration": 3301144699
             }
           },
           {
@@ -164,33 +260,33 @@
             },
             "result": {
               "status": "passed",
-              "duration": 467418499
+              "duration": 458027600
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 7,
-            "name": "the user enters the email \"haritha@gmail.com\"",
+            "name": "the user enters the email \"haritha11@gmail.com\"",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:12"
             },
             "result": {
               "status": "passed",
-              "duration": 66595499
+              "duration": 65637299
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 8,
-            "name": "the user enters the password \"haritha\"",
+            "name": "the user enters the password \"hari\"",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:16"
             },
             "result": {
               "status": "passed",
-              "duration": 40128799
+              "duration": 40172300
             }
           },
           {
@@ -203,33 +299,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 403585100
+              "duration": 434675400
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 10,
-            "name": "the login result should be \"fail\"",
+            "name": "the message \"The credentials provided are incorrect\" should be displayed",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:24"
             },
             "result": {
               "status": "passed",
-              "duration": 286199
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 11,
-            "name": "the message \"The credentials provided are incorrect\" should be displayed",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:32"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 60185499
+              "duration": 68375200
             }
           },
           {
@@ -237,7 +320,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 589885600
+              "duration": 739790500
             }
           }
         ],
@@ -261,7 +344,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 623427400
+              "duration": 861265800
             }
           },
           {
@@ -274,7 +357,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 3969250199
+              "duration": 3792686399
             }
           },
           {
@@ -287,33 +370,33 @@
             },
             "result": {
               "status": "passed",
-              "duration": 529074899
+              "duration": 503676200
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 7,
-            "name": "the user enters the email \"haritha11@gmail.com\"",
+            "name": "the user enters the email \"\"",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:12"
             },
             "result": {
               "status": "passed",
-              "duration": 56294600
+              "duration": 83895300
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 8,
-            "name": "the user enters the password \"hari\"",
+            "name": "the user enters the password \"\"",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:16"
             },
             "result": {
               "status": "passed",
-              "duration": 31226099
+              "duration": 26392800
             }
           },
           {
@@ -326,33 +409,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 534378500
+              "duration": 427737799
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 10,
-            "name": "the login result should be \"fail\"",
+            "name": "the message \"No customer account found\" should be displayed",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:24"
             },
             "result": {
               "status": "passed",
-              "duration": 202900
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 11,
-            "name": "the message \"The credentials provided are incorrect\" should be displayed",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:32"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 57467799
+              "duration": 72447000
             }
           },
           {
@@ -360,7 +430,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 560847300
+              "duration": 922202499
             }
           }
         ],
@@ -384,7 +454,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 636329200
+              "duration": 940849900
             }
           },
           {
@@ -397,7 +467,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 3781026699
+              "duration": 3958436200
             }
           },
           {
@@ -410,7 +480,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 476827600
+              "duration": 614979499
             }
           },
           {
@@ -423,20 +493,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 55768400
+              "duration": 73798600
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 8,
-            "name": "the user enters the password \"\"",
+            "name": "the user enters the password \"haritha\"",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:16"
             },
             "result": {
               "status": "passed",
-              "duration": 19736199
+              "duration": 26885800
             }
           },
           {
@@ -449,33 +519,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 385775499
+              "duration": 507116399
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 10,
-            "name": "the login result should be \"fail\"",
+            "name": "the message \"No customer account found\" should be displayed",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:24"
             },
             "result": {
               "status": "passed",
-              "duration": 333100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 11,
-            "name": "the message \"No customer account found\" should be displayed",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:32"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 56996700
+              "duration": 59950100
             }
           },
           {
@@ -483,7 +540,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 557000999
+              "duration": 712579899
             }
           }
         ],
@@ -507,7 +564,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 665019700
+              "duration": 916334799
             }
           },
           {
@@ -520,7 +577,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 3673894599
+              "duration": 3418948399
             }
           },
           {
@@ -533,130 +590,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 470610100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "the user enters the email \"\"",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:12"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 50870299
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 8,
-            "name": "the user enters the password \"haritha\"",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:16"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 22816000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 9,
-            "name": "the user clicks the Log in button",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:20"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 778134300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 10,
-            "name": "the login result should be \"fail\"",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:24"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 554799
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 11,
-            "name": "the message \"No customer account found\" should be displayed",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:32"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 40187299
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 632184700
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@smoke",
-            "line": 1
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "haritha_08-07-2026-login-functionality;login-validation-with-multiple-credentials",
-        "keyword": "Scenario Outline",
-        "line": 20,
-        "name": "Login validation with multiple credentials",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 725031600
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 5,
-            "name": "the user is on the Demo Web Shop login page",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 3389085099
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 6,
-            "name": "the user clicks the Login link",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:8"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 559865600
+              "duration": 518724900
             }
           },
           {
@@ -669,7 +603,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 88033699
+              "duration": 74739099
             }
           },
           {
@@ -682,7 +616,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 43449400
+              "duration": 47382399
             }
           },
           {
@@ -695,33 +629,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 417134899
+              "duration": 465990099
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 10,
-            "name": "the login result should be \"fail\"",
+            "name": "the message \"Login was unsuccessful. Please correct the errors and try again.\" should be displayed",
             "match": {
               "location": "src\\test\\steps\\loginstep.ts:24"
             },
             "result": {
               "status": "passed",
-              "duration": 254100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 11,
-            "name": "the message \"Login was unsuccessful. Please correct the errors and try again.\" should be displayed",
-            "match": {
-              "location": "src\\test\\steps\\loginstep.ts:32"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 37804499
+              "duration": 69290699
             }
           },
           {
@@ -729,7 +650,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 521742300
+              "duration": 760051500
             }
           }
         ],

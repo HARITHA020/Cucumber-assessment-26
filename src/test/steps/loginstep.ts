@@ -21,14 +21,11 @@ When('the user clicks the Log in button', async function (this: CustomWorld) {
     await this.loginPage.clickLoginButton();
 });
 
-Then('the login result should be {string}', async function (this: CustomWorld, result: string) {
-    if (result === "success") {
-        await this.loginPage.verifySuccess();
-    }
-});
-
 Then('the message {string} should be displayed', async function (this: CustomWorld, message: string) {
-    if (message !== "fail") {
+
+    if (message.trim() === "") {
+        await this.loginPage.verifySuccess();
+    } else {
         await this.loginPage.verifyFailure(message);
     }
 
