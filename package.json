@@ -1,0 +1,32 @@
+{
+  "name": "haritha-cucumber-playwright-assesment-26",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js src/test/features",
+    "snippets": "cucumber-js --format snippets",
+    "smoke": "cucumber-js src/test/features --tags @smoke",
+    "regression": "cucumber-js src/test/features --tags @regression",
+    "parallel": "cucumber-js src/test/features --parallel 2",
+    "ci": "cucumber-js src/test/features --tags @smoke --format json:reports/reports.json",
+    "posttest": "npx ts-node src/helper/report.ts",
+    "test:failed": "cucumber-js @rerun.txt"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "multiple-cucumber-html-reporter": "^3.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.1",
+    "dotenv": "^17.4.2"
+  }
+}
